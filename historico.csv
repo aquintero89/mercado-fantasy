@@ -55604,3 +55604,601 @@
 2026-12-28,Bajadas,Pepelu,MC,Valencia,68197444,-1390688,-2.0
 2026-12-28,Bajadas,Y. Zabiri,DL,Racing,96296329,-1448243,-1.5
 2026-12-28,Bajadas,Vini Jr.,DL,Real Madrid,87147191,-1460149,-1.6
+2026-12-29,Subidas,Berenguer,DL,Athletic Club,108251493,+3110723,+3.0
+2026-12-29,Subidas,Pedri,MC,Barcelona,107498816,+2317331,+2.2
+2026-12-29,Subidas,Lamine Yamal,DL,Barcelona,164213360,+2113013,+1.3
+2026-12-29,Subidas,Rodri,MC,Barcelona,100849020,+1744127,+1.8
+2026-12-29,Subidas,Nico Williams,DL,Athletic Club,94105576,+1528795,+1.7
+2026-12-29,Subidas,Valverde,MC,Real Madrid,102347858,+1396032,+1.4
+2026-12-29,Subidas,Mikautadze,DL,Villarreal,76741163,+1373485,+1.8
+2026-12-29,Subidas,Fermín,MC,Barcelona,172136010,+1360657,+0.8
+2026-12-29,Subidas,Cubarsí,DF,Barcelona,69253385,+1163986,+1.7
+2026-12-29,Subidas,Roberto,DL,Espanyol,70479177,+1111694,+1.6
+2026-12-29,Subidas,Marcos Llorente,DF,Atlético,53529120,+1111158,+2.1
+2026-12-29,Subidas,Hancko,DF,Atlético,55193164,+1095330,+2.0
+2026-12-29,Subidas,Olmo,MC,Barcelona,72388080,+1085197,+1.5
+2026-12-29,Subidas,Cuti Romero,DF,Atlético,45817558,+949924,+2.1
+2026-12-29,Subidas,Ángel Pérez,MC,Alavés,76904481,+906352,+1.2
+2026-12-29,Subidas,Eric,DF,Barcelona,56547868,+849731,+1.5
+2026-12-29,Subidas,Konaté,DF,Real Madrid,45141316,+848562,+1.9
+2026-12-29,Subidas,Cancelo,DF,Barcelona,39863869,+835272,+2.1
+2026-12-29,Subidas,Kike Salas,DF,Sevilla,78183635,+743439,+1.0
+2026-12-29,Subidas,Gordon,DL,Barcelona,84847420,+738702,+0.9
+2026-12-29,Subidas,Xavi Espart,DF,Barcelona,25519837,+715207,+2.9
+2026-12-29,Subidas,Grimaldo,DF,Atlético,126393252,+702813,+0.6
+2026-12-29,Subidas,Adeyemi,DL,Barcelona,61041720,+675878,+1.1
+2026-12-29,Subidas,Unai Lopez,MC,Rayo Vallecano,53298012,+673522,+1.3
+2026-12-29,Subidas,Javi Hernández,MC,Espanyol,33599750,+652742,+2.0
+2026-12-29,Subidas,Kounde,DF,Barcelona,20649102,+625815,+3.1
+2026-12-29,Subidas,Juan Iglesias,DF,Sevilla,40039795,+621272,+1.6
+2026-12-29,Subidas,Navarro,MC,Athletic Club,22452044,+537433,+2.5
+2026-12-29,Subidas,O. Sancet,MC,Athletic Club,27445600,+533733,+2.0
+2026-12-29,Subidas,Lucas Boyé,DL,Alavés,24249388,+469605,+2.0
+2026-12-29,Subidas,Bellingham,MC,Real Madrid,183797594,+462769,+0.3
+2026-12-29,Subidas,Courtois,PT,Real Madrid,52052032,+418367,+0.8
+2026-12-29,Subidas,Pepe,DL,Villarreal,26254626,+412244,+1.6
+2026-12-29,Subidas,Fofana,MC,Sevilla,59204532,+407342,+0.7
+2026-12-29,Subidas,Deossa,MC,Real Betis,14507366,+399723,+2.8
+2026-12-29,Subidas,Rüdiger,DF,Real Madrid,18243436,+370953,+2.1
+2026-12-29,Subidas,Arda Güler,MC,Real Madrid,170847683,+300372,+0.2
+2026-12-29,Subidas,T. Martínez,DL,Alavés,11437941,+280284,+2.5
+2026-12-29,Subidas,A. Castrín,DF,Sevilla,15492955,+260388,+1.7
+2026-12-29,Subidas,Camavinga,MC,Real Madrid,13634141,+247383,+1.8
+2026-12-29,Subidas,Raphinha,DL,Barcelona,198213315,+231090,+0.1
+2026-12-29,Subidas,C. Romero,DF,Villarreal,12261652,+212954,+1.8
+2026-12-29,Subidas,Yuri,DF,Athletic Club,35204564,+198167,+0.6
+2026-12-29,Subidas,Gueye,MC,Villarreal,26922168,+178629,+0.7
+2026-12-29,Subidas,El Hilali,DF,Espanyol,32850842,+175644,+0.5
+2026-12-29,Subidas,Vargas,DL,Sevilla,6973657,+147563,+2.2
+2026-12-29,Subidas,Suazo,DF,Sevilla,17108880,+128150,+0.8
+2026-12-29,Subidas,Félix Correia,DL,Sevilla,29228741,+114021,+0.4
+2026-12-29,Subidas,Vivian,DF,Athletic Club,4518559,+93580,+2.1
+2026-12-29,Subidas,Álvaro García,MC,Rayo Vallecano,9540466,+79066,+0.8
+2026-12-29,Subidas,Koke,MC,Atlético,10073708,+69585,+0.7
+2026-12-29,Subidas,Bryan,DL,Espanyol,8104252,+64738,+0.8
+2026-12-29,Subidas,Aimar,MC,Osasuna,4945755,+63779,+1.3
+2026-12-29,Subidas,Niño,DL,Málaga,8191684,+63503,+0.8
+2026-12-29,Subidas,Kochorashvili,MC,Sevilla,2314346,+59114,+2.6
+2026-12-29,Subidas,Riedel,DF,Espanyol,4152629,+56025,+1.4
+2026-12-29,Subidas,Isi,MC,Rayo Vallecano,6644753,+54991,+0.8
+2026-12-29,Subidas,Dela,DF,Levante,11499083,+52291,+0.5
+2026-12-29,Subidas,Mouriño,DF,Villarreal,5387080,+48704,+0.9
+2026-12-29,Subidas,Danjuma,DL,Valencia,5237177,+43673,+0.8
+2026-12-29,Subidas,Júnior R.,PT,Villarreal,3248773,+33356,+1.0
+2026-12-29,Subidas,Costa,DF,Villarreal,2118138,+27772,+1.3
+2026-12-29,Subidas,Vlachodimos,PT,Sevilla,17209197,+21278,+0.1
+2026-12-29,Subidas,Cardona,DF,Villarreal,1537479,+20803,+1.4
+2026-12-29,Subidas,Guridi,MC,Sevilla,1314695,+11391,+0.9
+2026-12-29,Subidas,Aitor Ruibal,DF,Real Betis,764282,+9423,+1.2
+2026-12-29,Subidas,Thiago Pitarch,MC,Real Madrid,838161,+7638,+0.9
+2026-12-29,Subidas,Vanja Drkusic,DF,Espanyol,987927,+4986,+0.5
+2026-12-29,Subidas,Kita,DF,Real Sociedad,697154,+4810,+0.7
+2026-12-29,Subidas,Ballestero,DF,Alavés,697410,+4800,+0.7
+2026-12-29,Subidas,A. Fortuño,PT,Espanyol,8521547,+4429,+0.1
+2026-12-29,Subidas,Andrés,PT,Málaga,727997,+3525,+0.5
+2026-12-29,Subidas,Pastor,DF,Málaga,729475,+3463,+0.5
+2026-12-29,Subidas,Carlos Lopez,PT,Málaga,729515,+3462,+0.5
+2026-12-29,Subidas,Egiluz,DF,Athletic Club,729623,+3457,+0.5
+2026-12-29,Subidas,Haitam,DL,Málaga,729642,+3456,+0.5
+2026-12-29,Subidas,Maroan,DL,Athletic Club,729751,+3452,+0.5
+2026-12-29,Subidas,Julio Díaz,DF,Sevilla,729816,+3449,+0.5
+2026-12-29,Subidas,C. Rivero,PT,Valencia,729932,+3444,+0.5
+2026-12-29,Subidas,Tenés,DL,Valencia,729975,+3443,+0.5
+2026-12-29,Subidas,Mullerat,DL,Espanyol,730032,+3440,+0.5
+2026-12-29,Subidas,Mañas,DL,Alavés,730122,+3437,+0.5
+2026-12-29,Subidas,Beitia,DF,Real Sociedad,730127,+3436,+0.5
+2026-12-29,Subidas,Y. Santiago,MC,Elche CF,730127,+3436,+0.5
+2026-12-29,Subidas,Diatta,MC,Villarreal,730184,+3434,+0.5
+2026-12-29,Subidas,Llorenç,PT,Espanyol,730227,+3432,+0.5
+2026-12-29,Subidas,Alonso,DL,Rayo Vallecano,730227,+3432,+0.5
+2026-12-29,Subidas,Ruben,PT,Villarreal,730246,+3431,+0.5
+2026-12-29,Subidas,Juanmi,DL,Getafe,730269,+3430,+0.5
+2026-12-29,Subidas,Odriozola,DF,Real Sociedad,730336,+3428,+0.5
+2026-12-29,Subidas,Germán,PT,Deportivo,730351,+3427,+0.5
+2026-12-29,Subidas,Edu Altozano,MC,Sevilla,730383,+3426,+0.5
+2026-12-29,Subidas,Iker Muñoz,DF,Sevilla,730383,+3426,+0.5
+2026-12-29,Subidas,J. Ives Valou,DF,Getafe,730383,+3426,+0.5
+2026-12-29,Subidas,De Las Sias,DF,Rayo Vallecano,730383,+3426,+0.5
+2026-12-29,Subidas,Xanet Olaiz,DF,Alavés,730406,+3425,+0.5
+2026-12-29,Subidas,F. Garcés,DF,Alavés,730409,+3425,+0.5
+2026-12-29,Subidas,Swiderski,PT,Alavés,730389,+3425,+0.5
+2026-12-29,Subidas,Marcao,DF,Sevilla,730494,+3421,+0.5
+2026-12-29,Subidas,Mauro,MC,Osasuna,730487,+3421,+0.5
+2026-12-29,Subidas,Rubén S.,DF,Elche CF,730526,+3420,+0.5
+2026-12-29,Subidas,Cestero,MC,Real Madrid,730670,+3414,+0.5
+2026-12-29,Subidas,Lozano,DF,Rayo Vallecano,730697,+3413,+0.5
+2026-12-29,Subidas,Ibra Drj,DL,Getafe,730697,+3413,+0.5
+2026-12-29,Subidas,Jose Angel,DF,Espanyol,730697,+3413,+0.5
+2026-12-29,Subidas,Timera,DF,Espanyol,730697,+3413,+0.5
+2026-12-29,Subidas,A. Vallecillo,MC,Racing,730690,+3413,+0.5
+2026-12-29,Subidas,Panach,DF,Valencia,730715,+3412,+0.5
+2026-12-29,Subidas,Santos,DF,Osasuna,730712,+3412,+0.5
+2026-12-29,Subidas,Letacek,PT,Getafe,730765,+3410,+0.5
+2026-12-29,Subidas,A. Osambela,MC,Osasuna,730761,+3410,+0.5
+2026-12-29,Subidas,Fran González,PT,Sevilla,730758,+3410,+0.5
+2026-12-29,Subidas,Galdin,PT,Levante,730788,+3409,+0.5
+2026-12-29,Subidas,Risco,MC,Getafe,730786,+3409,+0.5
+2026-12-29,Subidas,Comas,DF,Deportivo,730813,+3408,+0.5
+2026-12-29,Subidas,Ferrer,PT,Getafe,730811,+3408,+0.5
+2026-12-29,Subidas,F. Mendy,DF,Real Madrid,730909,+3404,+0.5
+2026-12-29,Subidas,Iñigo,MC,Racing,730983,+3401,+0.5
+2026-12-29,Subidas,D. Martínez,DF,Atlético,731002,+3400,+0.5
+2026-12-29,Subidas,Adrián Molina,PT,Rayo Vallecano,731064,+3397,+0.5
+2026-12-29,Subidas,Joselu,DL,Getafe,731064,+3397,+0.5
+2026-12-29,Subidas,Lobete,DL,Málaga,731083,+3396,+0.5
+2026-12-29,Subidas,Arana,DL,Racing,731126,+3395,+0.5
+2026-12-29,Subidas,Fran Pérez,MC,Rayo Vallecano,731131,+3394,+0.5
+2026-12-29,Subidas,Ibra,DL,Sevilla,731166,+3393,+0.5
+2026-12-29,Subidas,Marco Román,MC,Rayo Vallecano,731166,+3393,+0.5
+2026-12-29,Subidas,Manel Usedo,MC,Levante,731166,+3393,+0.5
+2026-12-29,Subidas,Esquivel,PT,Atlético,731203,+3391,+0.5
+2026-12-29,Subidas,Gorka Carrera,DL,Real Sociedad,731206,+3391,+0.5
+2026-12-29,Subidas,Barzic,DF,Elche CF,731211,+3391,+0.5
+2026-12-29,Subidas,Manu Bueno,MC,Sevilla,731242,+3390,+0.5
+2026-12-29,Subidas,Fraga,PT,Real Sociedad,731253,+3389,+0.5
+2026-12-29,Subidas,Cabello,DF,Levante,731263,+3389,+0.5
+2026-12-29,Subidas,Paco Cortes,DL,Levante,731252,+3389,+0.5
+2026-12-29,Subidas,Obed Vargas,MC,Atlético,731330,+3386,+0.5
+2026-12-29,Subidas,A. Iturbe,PT,Elche CF,731324,+3386,+0.5
+2026-12-29,Subidas,Ramon,MC,Málaga,731373,+3384,+0.5
+2026-12-29,Subidas,Luis García,DT,Sevilla,731404,+3383,+0.5
+2026-12-29,Subidas,Sánchez Flores,DT,Alavés,731404,+3383,+0.5
+2026-12-29,Subidas,Cardoso,DF,Sevilla,731432,+3382,+0.5
+2026-12-29,Subidas,Nico Serrano,DL,Athletic Club,731513,+3379,+0.5
+2026-12-29,Subidas,Bauza,MC,Espanyol,731634,+3373,+0.5
+2026-12-29,Subidas,Marc Santos,DF,Levante,731634,+3373,+0.5
+2026-12-29,Subidas,Novoa,DF,Alavés,731676,+3372,+0.5
+2026-12-29,Subidas,Antañón,MC,Celta,731723,+3370,+0.5
+2026-12-29,Subidas,Becerra,MC,Rayo Vallecano,731723,+3370,+0.5
+2026-12-29,Subidas,Kevin,DL,Deportivo,731778,+3367,+0.5
+2026-12-29,Subidas,José Alberto,DT,Racing,731818,+3366,+0.5
+2026-12-29,Subidas,Iván Villar,PT,Celta,731900,+3362,+0.5
+2026-12-29,Subidas,Marchal,MC,Real Sociedad,731957,+3360,+0.5
+2026-12-29,Subidas,Burcio,MC,Celta,731987,+3359,+0.5
+2026-12-29,Subidas,Monreal,DF,Athletic Club,731987,+3359,+0.5
+2026-12-29,Subidas,Diallo,MC,Alavés,731998,+3358,+0.5
+2026-12-29,Subidas,Alberto Calatrava,MC,Levante,732103,+3354,+0.5
+2026-12-29,Subidas,Cheikh Thiam,MC,Villarreal,732123,+3353,+0.5
+2026-12-29,Subidas,A. Rodriguez,PT,Alavés,732135,+3353,+0.5
+2026-12-29,Subidas,Djalo,DL,Athletic Club,732164,+3351,+0.5
+2026-12-29,Subidas,Rayane,DL,Rayo Vallecano,732214,+3349,+0.5
+2026-12-29,Subidas,Zakharyan,MC,Real Sociedad,732278,+3347,+0.5
+2026-12-29,Subidas,Diaby,DF,Elche CF,732293,+3346,+0.5
+2026-12-29,Subidas,P. Campos,PT,Levante,732347,+3344,+0.5
+2026-12-29,Subidas,Alexis Ciria,DL,Real Madrid,732372,+3343,+0.5
+2026-12-29,Subidas,Josan,MC,Elche CF,732410,+3341,+0.5
+2026-12-29,Subidas,Aimar Blázquez,DL,Valencia,732475,+3338,+0.5
+2026-12-29,Subidas,Guevara,MC,Alavés,732494,+3338,+0.5
+2026-12-29,Subidas,Izei,MC,Alavés,732512,+3337,+0.5
+2026-12-29,Subidas,Caste,MC,Racing,732525,+3336,+0.5
+2026-12-29,Subidas,Balliu,DF,Rayo Vallecano,732623,+3332,+0.5
+2026-12-29,Subidas,Grady Diangana,DL,Elche CF,732707,+3329,+0.5
+2026-12-29,Subidas,Jofre,DL,Espanyol,732719,+3328,+0.5
+2026-12-29,Subidas,Pelayo,DF,Rayo Vallecano,732793,+3325,+0.5
+2026-12-29,Subidas,Á. Padilla,DL,Elche CF,732917,+3320,+0.5
+2026-12-29,Subidas,Otu Jr,MC,Málaga,733013,+3316,+0.5
+2026-12-29,Subidas,Luís Castro,DT,Levante,733061,+3314,+0.5
+2026-12-29,Subidas,J. Vertrouwd,DF,Rayo Vallecano,733139,+3311,+0.5
+2026-12-29,Subidas,Rafa Romero,PT,Sevilla,733199,+3308,+0.5
+2026-12-29,Subidas,BOA. Bonel,DL,Osasuna,733265,+3306,+0.5
+2026-12-29,Subidas,Jauregi,DL,Málaga,733300,+3304,+0.5
+2026-12-29,Subidas,Dani Barcia,DF,Deportivo,733348,+3302,+0.5
+2026-12-29,Subidas,Prados,MC,Athletic Club,734021,+3274,+0.4
+2026-12-29,Subidas,Aihen,DF,Real Sociedad,734172,+3268,+0.4
+2026-12-29,Subidas,Hugo Pérez,MC,Racing,734259,+3264,+0.4
+2026-12-29,Subidas,Marín,MC,Real Sociedad,734330,+3261,+0.4
+2026-12-29,Subidas,Saba Sazonov,DF,Getafe,734399,+3258,+0.4
+2026-12-29,Subidas,Beñat,DT,Rayo Vallecano,734457,+3256,+0.4
+2026-12-29,Subidas,Antonio Hidalgo,DT,Deportivo,734538,+3253,+0.4
+2026-12-29,Subidas,Padilla,PT,Athletic Club,734637,+3248,+0.4
+2026-12-29,Subidas,J. Berrocal,DF,Málaga,734776,+3243,+0.4
+2026-12-29,Subidas,Nizar El Jmili,DL,Villarreal,734792,+3242,+0.4
+2026-12-29,Subidas,Jaume Durà,MC,Valencia,734792,+3242,+0.4
+2026-12-29,Subidas,Óscar López,MC,Getafe,734792,+3242,+0.4
+2026-12-29,Subidas,Osorio,DL,Elche CF,734977,+3234,+0.4
+2026-12-29,Subidas,Marrero,PT,Real Sociedad,735593,+3209,+0.4
+2026-12-29,Subidas,El Abdellaoui,DL,Celta,735795,+3200,+0.4
+2026-12-29,Subidas,Hugo Sotelo,MC,Levante,735882,+3197,+0.4
+2026-12-29,Subidas,Guliashvili,DL,Racing,736220,+3182,+0.4
+2026-12-29,Subidas,Rockson,DF,Osasuna,736253,+3181,+0.4
+2026-12-29,Subidas,Murillo,DF,Málaga,736308,+3179,+0.4
+2026-12-29,Subidas,Riki,MC,Deportivo,736415,+3174,+0.4
+2026-12-29,Subidas,Diego López,DL,Valencia,736456,+3173,+0.4
+2026-12-29,Subidas,Eder Aller,PT,Barcelona,736728,+3161,+0.4
+2026-12-29,Subidas,E. Ponce,DL,Elche CF,736894,+3154,+0.4
+2026-12-29,Subidas,Iñigo Perez,DT,Villarreal,737464,+3131,+0.4
+2026-12-29,Subidas,Noé,MC,Deportivo,737469,+3130,+0.4
+2026-12-29,Subidas,Claudio Giraldez,DT,Celta,737507,+3129,+0.4
+2026-12-29,Subidas,Foulquier,DF,Valencia,737525,+3128,+0.4
+2026-12-29,Subidas,Víctor G.,DF,Levante,737590,+3125,+0.4
+2026-12-29,Subidas,Nteka,DL,Rayo Vallecano,737633,+3124,+0.4
+2026-12-29,Subidas,R. Mendoza,MC,Atlético,737728,+3120,+0.4
+2026-12-29,Subidas,Eddahchouri,DL,Deportivo,738001,+3108,+0.4
+2026-12-29,Subidas,Córdoba,DF,Valencia,738487,+3088,+0.4
+2026-12-29,Subidas,Ali Houary,DL,Elche CF,738815,+3074,+0.4
+2026-12-29,Subidas,Javi Navarro,PT,Real Madrid,738836,+3073,+0.4
+2026-12-29,Subidas,Aznou,DF,Málaga,739386,+3051,+0.4
+2026-12-29,Subidas,Juani,DL,Málaga,739373,+3051,+0.4
+2026-12-29,Subidas,Javier Gil,DF,Atlético,739373,+3051,+0.4
+2026-12-29,Subidas,Gorosabel,DF,Espanyol,739418,+3049,+0.4
+2026-12-29,Subidas,RDT,DL,Rayo Vallecano,739463,+3047,+0.4
+2026-12-29,Subidas,Van Oevelen,PT,Valencia,739458,+3047,+0.4
+2026-12-29,Subidas,Á. Ortiz,DF,Real Betis,739527,+3045,+0.4
+2026-12-29,Subidas,Pedro Felipe,DF,Racing,739603,+3041,+0.4
+2026-12-29,Subidas,Iker Losada,DL,Real Betis,739632,+3040,+0.4
+2026-12-29,Subidas,Bayindir,PT,Celta,740060,+3022,+0.4
+2026-12-29,Subidas,Protesoni,MC,Alavés,740110,+3020,+0.4
+2026-12-29,Subidas,F. Calero,DF,Málaga,740156,+3018,+0.4
+2026-12-29,Subidas,Bardghji,DL,Barcelona,740271,+3014,+0.4
+2026-12-29,Subidas,Yanis Musuayi,DL,Levante,740650,+2998,+0.4
+2026-12-29,Subidas,Morante,DL,Real Betis,741001,+2983,+0.4
+2026-12-29,Subidas,A. Boayar,MC,Elche CF,741042,+2982,+0.4
+2026-12-29,Subidas,Salinas,DF,Málaga,741181,+2976,+0.4
+2026-12-29,Subidas,Miguel Rodríguez,DL,Alavés,741811,+2949,+0.4
+2026-12-29,Subidas,Eriksson,PT,Racing,742217,+2933,+0.4
+2026-12-29,Subidas,Mario Rivas,DF,Real Madrid,742337,+2928,+0.4
+2026-12-29,Subidas,Almeida,MC,Racing,742334,+2928,+0.4
+2026-12-29,Subidas,Moha Achraf,DL,Getafe,742430,+2924,+0.4
+2026-12-29,Subidas,Fidalgo,MC,Real Betis,742455,+2923,+0.4
+2026-12-29,Subidas,Diego Conde,PT,Real Betis,742655,+2914,+0.4
+2026-12-29,Subidas,Martim Neto,MC,Elche CF,742828,+2907,+0.4
+2026-12-29,Subidas,Youssef,DF,Alavés,742928,+2903,+0.4
+2026-12-29,Subidas,Kike García,DL,Espanyol,743014,+2899,+0.4
+2026-12-29,Subidas,Tsitaishvili,DL,Rayo Vallecano,743322,+2887,+0.4
+2026-12-29,Subidas,Matarazzo,DT,Real Sociedad,743549,+2877,+0.4
+2026-12-29,Subidas,D. Cárdenas,PT,Rayo Vallecano,743583,+2876,+0.4
+2026-12-29,Subidas,Lunin,PT,Real Madrid,743843,+2865,+0.4
+2026-12-29,Subidas,Arnau Ortiz,DL,Atlético,743960,+2860,+0.4
+2026-12-29,Subidas,B. Mayoral,DL,Getafe,744186,+2851,+0.4
+2026-12-29,Subidas,Facu,DF,Racing,744669,+2830,+0.4
+2026-12-29,Subidas,Luiz Felipe,DF,Rayo Vallecano,744677,+2830,+0.4
+2026-12-29,Subidas,Sergio,MC,Real Madrid,744762,+2827,+0.4
+2026-12-29,Subidas,Davinchi,DF,Getafe,744908,+2820,+0.4
+2026-12-29,Subidas,Herrando,DF,Osasuna,744989,+2817,+0.4
+2026-12-29,Subidas,Torró,MC,Osasuna,745838,+2782,+0.4
+2026-12-29,Subidas,Pellegrini,DT,Real Betis,745992,+2775,+0.4
+2026-12-29,Subidas,Szczesny,PT,Barcelona,746328,+2761,+0.4
+2026-12-29,Subidas,G. Bouaré,MC,Rayo Vallecano,746710,+2745,+0.4
+2026-12-29,Subidas,Junior,DF,Real Betis,747010,+2733,+0.4
+2026-12-29,Subidas,Alemâo,DL,Rayo Vallecano,747198,+2725,+0.4
+2026-12-29,Subidas,D. Villares,MC,Deportivo,747648,+2706,+0.4
+2026-12-29,Subidas,Raba,DL,Valencia,748363,+2676,+0.4
+2026-12-29,Subidas,Kike Barja,DL,Osasuna,749005,+2650,+0.4
+2026-12-29,Subidas,Illia Voloshyn,PT,Real Madrid,749083,+2646,+0.4
+2026-12-29,Subidas,Pacheco,DF,Real Sociedad,749476,+2630,+0.4
+2026-12-29,Subidas,Mantilla,DF,Racing,749596,+2625,+0.4
+2026-12-29,Subidas,Johaneko,DF,Athletic Club,749926,+2611,+0.3
+2026-12-29,Subidas,J. Vázquez,DF,Valencia,750559,+2585,+0.3
+2026-12-29,Subidas,Axel Tape,DF,Levante,751341,+2552,+0.3
+2026-12-29,Subidas,Mella,MC,Deportivo,751398,+2550,+0.3
+2026-12-29,Subidas,Faye,DF,Celta,751940,+2527,+0.3
+2026-12-29,Subidas,Maguette,MC,Racing,753212,+2474,+0.3
+2026-12-29,Subidas,Kiko F.,DF,Getafe,753299,+2471,+0.3
+2026-12-29,Subidas,Rego,MC,Athletic Club,753321,+2470,+0.3
+2026-12-29,Subidas,Pedro Díaz,MC,Rayo Vallecano,753391,+2467,+0.3
+2026-12-29,Subidas,A. Ferllo,PT,Deportivo,753517,+2462,+0.3
+2026-12-29,Subidas,Carmona,DF,Sevilla,753685,+2455,+0.3
+2026-12-29,Subidas,Simeone,DT,Atlético,753854,+2448,+0.3
+2026-12-29,Subidas,Guillén,MC,Sevilla,753883,+2446,+0.3
+2026-12-29,Subidas,Rodrygo,DL,Real Madrid,753883,+2446,+0.3
+2026-12-29,Subidas,Otorbi,DL,Valencia,754140,+2436,+0.3
+2026-12-29,Subidas,Mikel Rodriguez,MC,Alavés,754302,+2429,+0.3
+2026-12-29,Subidas,Kumbulla,DF,Rayo Vallecano,754967,+2401,+0.3
+2026-12-29,Subidas,J. Dominguez,DF,Atlético,755191,+2392,+0.3
+2026-12-29,Subidas,Rafa Fdez.,PT,Osasuna,755675,+2372,+0.3
+2026-12-29,Subidas,Castillo,MC,Atlético,755729,+2370,+0.3
+2026-12-29,Subidas,Boselli,DF,Getafe,755797,+2367,+0.3
+2026-12-29,Subidas,Mayol,MC,Valencia,756160,+2352,+0.3
+2026-12-29,Subidas,J. Musso,PT,Atlético,756307,+2345,+0.3
+2026-12-29,Subidas,Dieng,MC,Valencia,756491,+2338,+0.3
+2026-12-29,Subidas,Asencio,DF,Real Madrid,757124,+2311,+0.3
+2026-12-29,Subidas,R.P. Bigas,DF,Elche CF,757594,+2292,+0.3
+2026-12-29,Subidas,Alfon,DL,Sevilla,757703,+2287,+0.3
+2026-12-29,Subidas,Edin Terzic,DT,Athletic Club,759312,+2220,+0.3
+2026-12-29,Subidas,Jeremy Toljan,DF,Levante,760675,+2163,+0.3
+2026-12-29,Subidas,Peque,DL,Sevilla,760874,+2155,+0.3
+2026-12-29,Subidas,Manu Hernando,DF,Racing,760954,+2152,+0.3
+2026-12-29,Subidas,Aaron,DF,Racing,763010,+2066,+0.3
+2026-12-29,Subidas,Raúl,DL,Osasuna,763266,+2056,+0.3
+2026-12-29,Subidas,Javier Aguirre,DT,Valencia,766056,+1939,+0.3
+2026-12-29,Subidas,Orian Goren,MC,Barcelona,766353,+1927,+0.3
+2026-12-29,Subidas,Driouech,DL,Celta,766770,+1909,+0.2
+2026-12-29,Subidas,Rafa Rodríguez,MC,Málaga,768006,+1858,+0.2
+2026-12-29,Subidas,Mario Martín,MC,Getafe,769698,+1788,+0.2
+2026-12-29,Subidas,Valentini,DF,Alavés,772219,+1682,+0.2
+2026-12-29,Subidas,Iker Muñoz,MC,Osasuna,773414,+1633,+0.2
+2026-12-29,Subidas,Abdelkarim,DL,Barcelona,776082,+1522,+0.2
+2026-12-29,Subidas,Diego Rico,DF,Osasuna,776529,+1503,+0.2
+2026-12-29,Subidas,Francho,MC,Getafe,778035,+1440,+0.2
+2026-12-29,Subidas,Diakhaby,DF,Valencia,779076,+1397,+0.2
+2026-12-29,Subidas,Arrasate,DT,Osasuna,780947,+1319,+0.2
+2026-12-29,Subidas,Moscardo,MC,Espanyol,785864,+1114,+0.1
+2026-12-29,Subidas,Marcos,DL,Espanyol,786408,+1091,+0.1
+2026-12-29,Subidas,Danfakha,DL,Getafe,787658,+1039,+0.1
+2026-12-29,Subidas,Vizcay,DL,Athletic Club,787942,+1027,+0.1
+2026-12-29,Subidas,Villalibre,DL,Racing,791275,+888,+0.1
+2026-12-29,Subidas,Matteo Prati,MC,Racing,794033,+774,+0.1
+2026-12-29,Subidas,A. Abqar,DF,Getafe,798528,+586,+0.1
+2026-12-29,Subidas,Ochieng,DL,Real Sociedad,799203,+558,+0.1
+2026-12-29,Subidas,Aleñá,MC,Alavés,801707,+454,+0.1
+2026-12-29,Subidas,M. Aguado,MC,Elche CF,801722,+453,+0.1
+2026-12-29,Subidas,Izan M.,MC,Málaga,802554,+419,+0.1
+2026-12-29,Subidas,Mourinho,DT,Real Madrid,804388,+342,0.0
+2026-12-29,Subidas,Hansi Flick,DT,Barcelona,804810,+324,0.0
+2026-12-29,Subidas,Eder Sarabia,DT,Espanyol,806647,+248,0.0
+2026-12-29,Subidas,Pol Lozano,MC,Espanyol,808690,+163,0.0
+2026-12-29,Subidas,Q. Hartman,DF,Espanyol,1406314,+93,0.0
+2026-12-29,Subidas,Aitor Fdez,PT,Osasuna,811957,+27,0.0
+2026-12-29,Subidas,Jan Peries,MC,Espanyol,812446,+6,0.0
+2026-12-29,Bajadas,Brian Fariñas,MC,Barcelona,815342,-114,0.0
+2026-12-29,Bajadas,C. Puga,DF,Málaga,815408,-117,0.0
+2026-12-29,Bajadas,Buonanotte,MC,Elche CF,817125,-189,0.0
+2026-12-29,Bajadas,Arguibide,DF,Osasuna,817531,-206,0.0
+2026-12-29,Bajadas,Ratkov,DL,Levante,915615,-266,0.0
+2026-12-29,Bajadas,Pere Milla,DL,Espanyol,824597,-500,-0.1
+2026-12-29,Bajadas,Asp Jensen,MC,Deportivo,826259,-569,-0.1
+2026-12-29,Bajadas,Lomonaco,DF,Elche CF,828751,-673,-0.1
+2026-12-29,Bajadas,Cajuste,MC,Málaga,829743,-714,-0.1
+2026-12-29,Bajadas,Óscar Valentín,MC,Rayo Vallecano,830840,-760,-0.1
+2026-12-29,Bajadas,Bright Ede,DF,Deportivo,836112,-980,-0.1
+2026-12-29,Bajadas,Urko,MC,Espanyol,840727,-1172,-0.1
+2026-12-29,Bajadas,Ugrinic,MC,Valencia,843090,-1271,-0.2
+2026-12-29,Bajadas,O. Rey,MC,Levante,844823,-1343,-0.2
+2026-12-29,Bajadas,Joaquín,DL,Málaga,853997,-1725,-0.2
+2026-12-29,Bajadas,Livakovic,PT,Barcelona,857230,-1860,-0.2
+2026-12-29,Bajadas,Requena,MC,Levante,857670,-1878,-0.2
+2026-12-29,Bajadas,Carlos Macià,MC,Villarreal,865400,-2200,-0.3
+2026-12-29,Bajadas,Ifeanyi Ndukwe,DF,Levante,868690,-2337,-0.3
+2026-12-29,Bajadas,Uche,DL,Getafe,869965,-2390,-0.3
+2026-12-29,Bajadas,Sato,DL,Valencia,874723,-2589,-0.3
+2026-12-29,Bajadas,Areso,DF,Athletic Club,879917,-2805,-0.3
+2026-12-29,Bajadas,Juan Cruz,MC,Málaga,885860,-3053,-0.3
+2026-12-29,Bajadas,GAA. García,DL,Villarreal,889731,-3214,-0.4
+2026-12-29,Bajadas,Angeliño,DF,Deportivo,894854,-3427,-0.4
+2026-12-29,Bajadas,Iker Luque,DL,Racing,894904,-3429,-0.4
+2026-12-29,Bajadas,Bordalás,DT,Getafe,899439,-3618,-0.4
+2026-12-29,Bajadas,Freeman,DF,Villarreal,16867529,-3680,0.0
+2026-12-29,Bajadas,Cala,DL,Espanyol,904568,-3832,-0.4
+2026-12-29,Bajadas,Guruzeta,DL,Athletic Club,908566,-3999,-0.4
+2026-12-29,Bajadas,Oluwaseyi,DL,Villarreal,913912,-4221,-0.5
+2026-12-29,Bajadas,Hinojo,DF,Espanyol,1006056,-4351,-0.4
+2026-12-29,Bajadas,Pablo Durán,DL,Celta,918838,-4427,-0.5
+2026-12-29,Bajadas,Manu Sánchez,DF,Levante,925025,-4684,-0.5
+2026-12-29,Bajadas,Del Castillo,DL,Osasuna,935846,-5135,-0.5
+2026-12-29,Bajadas,Álvaro Núñez,DF,Celta,938728,-5255,-0.6
+2026-12-29,Bajadas,Gorrotxa,MC,Real Sociedad,950911,-5763,-0.6
+2026-12-29,Bajadas,Sangante,DF,Sevilla,953370,-5865,-0.6
+2026-12-29,Bajadas,Puado,MC,Espanyol,959931,-6139,-0.6
+2026-12-29,Bajadas,Endrick,DL,Real Madrid,963752,-6298,-0.6
+2026-12-29,Bajadas,Johnny,MC,Atlético,2940986,-6422,-0.2
+2026-12-29,Bajadas,Pau Navarro,DF,Villarreal,971424,-6618,-0.7
+2026-12-29,Bajadas,Starfelt,DF,Celta,984852,-7177,-0.7
+2026-12-29,Bajadas,Paco López,DT,Málaga,992504,-7496,-0.7
+2026-12-29,Bajadas,Einar,DF,Málaga,992845,-7510,-0.8
+2026-12-29,Bajadas,Sadiq,DL,Valencia,1095162,-8447,-0.8
+2026-12-29,Bajadas,A. Alti,DF,Deportivo,1016696,-8504,-0.8
+2026-12-29,Bajadas,Ximo Navarro,DF,Deportivo,1018748,-8590,-0.8
+2026-12-29,Bajadas,Hugo Duro,DL,Valencia,1019360,-8615,-0.8
+2026-12-29,Bajadas,Hector Fort,DF,Real Sociedad,1027629,-8960,-0.9
+2026-12-29,Bajadas,Thiago,MC,Levante,1028197,-8983,-0.9
+2026-12-29,Bajadas,Iván Azón,DL,Getafe,1039679,-9462,-0.9
+2026-12-29,Bajadas,Belocian,DF,Racing,1040564,-9499,-0.9
+2026-12-29,Bajadas,Dubasin,DL,Osasuna,1047285,-9779,-0.9
+2026-12-29,Bajadas,Cáceres,DF,Celta,1054265,-10069,-0.9
+2026-12-29,Bajadas,Iago Aspas,DL,Celta,1067013,-10601,-1.0
+2026-12-29,Bajadas,Morcillo,MC,Elche CF,1068046,-10644,-1.0
+2026-12-29,Bajadas,Brahim,MC,Real Madrid,1074946,-10931,-1.0
+2026-12-29,Bajadas,M. Loureiro,DF,Deportivo,1508090,-11130,-0.7
+2026-12-29,Bajadas,Herrera,MC,Real Sociedad,1106232,-12235,-1.1
+2026-12-29,Bajadas,Harvey Elliott,MC,Valencia,1120785,-12841,-1.1
+2026-12-29,Bajadas,Williot,MC,Celta,2096772,-13054,-0.6
+2026-12-29,Bajadas,Gudelj,DF,Getafe,1446830,-13156,-0.9
+2026-12-29,Bajadas,P. Martínez,MC,Málaga,1675932,-13428,-0.8
+2026-12-29,Bajadas,Ejuke,DL,Sevilla,2018499,-13631,-0.7
+2026-12-29,Bajadas,Mujaid Sadick,DF,Rayo Vallecano,1143317,-13780,-1.2
+2026-12-29,Bajadas,Scuri,DL,Sevilla,1145625,-13876,-1.2
+2026-12-29,Bajadas,Gayá,DF,Valencia,3990330,-15007,-0.4
+2026-12-29,Bajadas,Copete,DF,Valencia,1647108,-15528,-0.9
+2026-12-29,Bajadas,V. Rosier,DF,Osasuna,2487605,-15761,-0.6
+2026-12-29,Bajadas,Gerenabarrena,MC,Athletic Club,1200095,-16146,-1.3
+2026-12-29,Bajadas,A. Santiago,MC,Espanyol,1203404,-16284,-1.3
+2026-12-29,Bajadas,Denis Suárez,MC,Alavés,1639716,-16637,-1.0
+2026-12-29,Bajadas,Saliba,MC,Villarreal,1212074,-16645,-1.4
+2026-12-29,Bajadas,Nuñez,DF,Espanyol,1229981,-17391,-1.4
+2026-12-29,Bajadas,Pepe Contreras,DT,Elche CF,1232504,-17496,-1.4
+2026-12-29,Bajadas,A. Batalla,PT,Rayo Vallecano,1365053,-17890,-1.3
+2026-12-29,Bajadas,Recio,DF,Málaga,1247149,-18106,-1.4
+2026-12-29,Bajadas,De Frutos,DL,Rayo Vallecano,26614752,-18427,-0.1
+2026-12-29,Bajadas,Yeray,DF,Athletic Club,1255482,-18454,-1.4
+2026-12-29,Bajadas,Raúl Moro,DL,Osasuna,2627067,-19167,-0.7
+2026-12-29,Bajadas,M. Sarr,DF,Real Sociedad,1584499,-19617,-1.2
+2026-12-29,Bajadas,Nacho Perez,DF,Levante,1283565,-19624,-1.5
+2026-12-29,Bajadas,T. Morente,DL,Elche CF,1298304,-20238,-1.5
+2026-12-29,Bajadas,Bardeli,MC,Levante,1300431,-20326,-1.5
+2026-12-29,Bajadas,Jauregizar,MC,Athletic Club,1486794,-20703,-1.4
+2026-12-29,Bajadas,B. Sangare,DF,Elche CF,2038263,-21280,-1.0
+2026-12-29,Bajadas,Sorloth,DL,Atlético,1370403,-23242,-1.7
+2026-12-29,Bajadas,Quagliata,DF,Deportivo,3443274,-23588,-0.7
+2026-12-29,Bajadas,B. Iglesias,DL,Celta,1392442,-24160,-1.7
+2026-12-29,Bajadas,Andrés Martín,DL,Racing,1395194,-24275,-1.7
+2026-12-29,Bajadas,Turrientes,MC,Real Sociedad,1402755,-24590,-1.7
+2026-12-29,Bajadas,Robbie Ure,DL,Sevilla,2273273,-25311,-1.1
+2026-12-29,Bajadas,Arnau,DF,Valencia,1667117,-25596,-1.5
+2026-12-29,Bajadas,Christensen,DF,Barcelona,1446868,-26428,-1.8
+2026-12-29,Bajadas,M. Román,MC,Celta,4325396,-26818,-0.6
+2026-12-29,Bajadas,Etta Eyong,DL,Levante,1459442,-26952,-1.8
+2026-12-29,Bajadas,Llorente,DF,Real Betis,1465779,-27216,-1.8
+2026-12-29,Bajadas,Pedrosa,DF,Rayo Vallecano,2152739,-27346,-1.3
+2026-12-29,Bajadas,H. González,MC,Celta,1473373,-27532,-1.8
+2026-12-29,Bajadas,M. Casadó,MC,Deportivo,2626054,-28145,-1.1
+2026-12-29,Bajadas,Jorge Salinas,DF,Racing,1607863,-28363,-1.7
+2026-12-29,Bajadas,Abel Bretones,DF,Osasuna,1512323,-29155,-1.9
+2026-12-29,Bajadas,Álex Balde,DF,Barcelona,1689987,-29558,-1.7
+2026-12-29,Bajadas,Noubi,DF,Deportivo,1558663,-31086,-2.0
+2026-12-29,Bajadas,H. Rincón,DF,Athletic Club,2076814,-31332,-1.5
+2026-12-29,Bajadas,Zubeldia,DF,Real Sociedad,1576727,-31839,-2.0
+2026-12-29,Bajadas,Pablo Ramón,DF,Racing,1579317,-31947,-2.0
+2026-12-29,Bajadas,Javi Guerra,MC,Valencia,24606115,-32214,-0.1
+2026-12-29,Bajadas,I. Romero,DL,Levante,4445538,-32326,-0.7
+2026-12-29,Bajadas,I. Akhomach,DL,Villarreal,4557356,-32501,-0.7
+2026-12-29,Bajadas,Maffeo,DF,Valencia,1793139,-32785,-1.8
+2026-12-29,Bajadas,Á. Carreras,DF,Real Madrid,1917039,-33222,-1.7
+2026-12-29,Bajadas,Hugo Alvarez,MC,Celta,2678231,-33514,-1.2
+2026-12-29,Bajadas,Isaac,DL,Sevilla,2075300,-33784,-1.6
+2026-12-29,Bajadas,F. Bernal,MC,Real Betis,1625932,-33889,-2.0
+2026-12-29,Bajadas,De Haas,DF,Valencia,1634603,-34250,-2.1
+2026-12-29,Bajadas,Javi Rueda,DF,Celta,2240623,-34911,-1.5
+2026-12-29,Bajadas,A. Rebbach,MC,Alavés,1662631,-35418,-2.1
+2026-12-29,Bajadas,Miguel Sierra,DL,Sevilla,2946036,-36576,-1.2
+2026-12-29,Bajadas,Rioja,MC,Valencia,3054806,-36755,-1.2
+2026-12-29,Bajadas,Redondo,MC,Elche CF,2582662,-39116,-1.5
+2026-12-29,Bajadas,Pablo García,DL,Racing,1918419,-39715,-2.0
+2026-12-29,Bajadas,Dotor,MC,Málaga,1847266,-43111,-2.3
+2026-12-29,Bajadas,Lo Celso,MC,Real Betis,1883070,-43926,-2.3
+2026-12-29,Bajadas,Peio Canales,MC,Athletic Club,3770544,-44283,-1.2
+2026-12-29,Bajadas,Amatucci,MC,Deportivo,4115384,-44827,-1.1
+2026-12-29,Bajadas,Aramburu,DF,Real Sociedad,3362794,-45047,-1.3
+2026-12-29,Bajadas,Chupe,DL,Málaga,2408586,-45477,-1.9
+2026-12-29,Bajadas,Febas,MC,Celta,2038147,-45678,-2.2
+2026-12-29,Bajadas,Iván Martín,MC,Racing,2693103,-45869,-1.7
+2026-12-29,Bajadas,Rafita,DF,Málaga,1941298,-46925,-2.4
+2026-12-29,Bajadas,Cepeda,DL,Elche CF,2290233,-47151,-2.0
+2026-12-29,Bajadas,Mandi,DF,Levante,3232245,-48355,-1.5
+2026-12-29,Bajadas,Moi Gómez,MC,Osasuna,6408845,-48935,-0.8
+2026-12-29,Bajadas,Carvajal,DF,Getafe,3336061,-50458,-1.5
+2026-12-29,Bajadas,Javi Galán,DF,Celta,2610652,-50894,-1.9
+2026-12-29,Bajadas,Foyth,DF,Villarreal,3608224,-51241,-1.4
+2026-12-29,Bajadas,Mangala,MC,Getafe,2138576,-51321,-2.3
+2026-12-29,Bajadas,Emil Audero,PT,Rayo Vallecano,3581587,-51386,-1.4
+2026-12-29,Bajadas,Enes Ünal,DL,Getafe,3824098,-52539,-1.4
+2026-12-29,Bajadas,Stassin,DL,Sevilla,2875916,-52755,-1.8
+2026-12-29,Bajadas,Carreira,DF,Celta,2900874,-53562,-1.8
+2026-12-29,Bajadas,Gavi,MC,Barcelona,3354371,-54474,-1.6
+2026-12-29,Bajadas,Adama Traoré,DL,Deportivo,2457813,-54538,-2.2
+2026-12-29,Bajadas,Carlos Espí,DL,Real Madrid,3685254,-54627,-1.5
+2026-12-29,Bajadas,E. Militão,DF,Real Madrid,3001190,-55828,-1.8
+2026-12-29,Bajadas,Tchouaméni,MC,Real Madrid,27165054,-56955,-0.2
+2026-12-29,Bajadas,Valentín Gómez,DF,Real Betis,2441578,-58011,-2.3
+2026-12-29,Bajadas,Le Normand,DF,Atlético,3458652,-60201,-1.7
+2026-12-29,Bajadas,Javi Rodríguez,DF,Celta,4057701,-60808,-1.5
+2026-12-29,Bajadas,Tárrega,DF,Valencia,12249502,-62039,-0.5
+2026-12-29,Bajadas,Mojica,DF,Getafe,3666304,-62771,-1.7
+2026-12-29,Bajadas,V. Chust,DF,Elche CF,6180903,-63035,-1.0
+2026-12-29,Bajadas,Trent,DF,Real Madrid,3291959,-67445,-2.0
+2026-12-29,Bajadas,Oskarsson,DL,Real Sociedad,4361931,-68284,-1.5
+2026-12-29,Bajadas,Moncayola,MC,Osasuna,3101377,-69523,-2.2
+2026-12-29,Bajadas,Lemar,MC,Elche CF,3094269,-71154,-2.2
+2026-12-29,Bajadas,Kubo,MC,Real Sociedad,6292770,-76509,-1.2
+2026-12-29,Bajadas,Sergio Gómez,DF,Real Sociedad,5578704,-77011,-1.4
+2026-12-29,Bajadas,Dumfries,DF,Real Madrid,3735040,-78416,-2.1
+2026-12-29,Bajadas,Dani Lorenzo,MC,Málaga,3318795,-80160,-2.4
+2026-12-29,Bajadas,Guido Rodríguez,MC,Valencia,6592990,-80365,-1.2
+2026-12-29,Bajadas,Dolan,DL,Espanyol,3822733,-82417,-2.1
+2026-12-29,Bajadas,Comesaña,MC,Villarreal,3680904,-83097,-2.2
+2026-12-29,Bajadas,G. Villar,MC,Elche CF,5494260,-83143,-1.5
+2026-12-29,Bajadas,Sergio Herrera,PT,Osasuna,6249916,-83730,-1.3
+2026-12-29,Bajadas,Ceballos,MC,Real Betis,3611688,-83994,-2.3
+2026-12-29,Bajadas,R. Brugué,DL,Levante,5598800,-88020,-1.5
+2026-12-29,Bajadas,Jonny Otto,DF,Alavés,6769228,-89199,-1.3
+2026-12-29,Bajadas,Olasagasti,MC,Levante,8459194,-90520,-1.1
+2026-12-29,Bajadas,Blanco,MC,Alavés,10122906,-92157,-0.9
+2026-12-29,Bajadas,Larrubia,MC,Málaga,6380174,-93008,-1.4
+2026-12-29,Bajadas,Bellerín,DF,Real Betis,8785546,-93265,-1.1
+2026-12-29,Bajadas,Djene,DF,Getafe,5446282,-93402,-1.7
+2026-12-29,Bajadas,Gerard,DL,Villarreal,6290715,-95653,-1.5
+2026-12-29,Bajadas,Parrott,DL,Real Betis,5031410,-100243,-2.0
+2026-12-29,Bajadas,Luismi Cruz,DL,Deportivo,4829329,-102658,-2.1
+2026-12-29,Bajadas,Bil Nsongo,DL,Deportivo,12220332,-105852,-0.9
+2026-12-29,Bajadas,Ferran Jutglà,DL,Celta,5529032,-107458,-1.9
+2026-12-29,Bajadas,Unai Simón,PT,Athletic Club,29623319,-110059,-0.4
+2026-12-29,Bajadas,M. Dituro,PT,Elche CF,12563124,-115229,-0.9
+2026-12-29,Bajadas,Riquelme,MC,Real Betis,7177033,-115774,-1.6
+2026-12-29,Bajadas,Leo Román,PT,Deportivo,12729003,-121020,-0.9
+2026-12-29,Bajadas,Boyomo,DF,Osasuna,5159016,-121179,-2.3
+2026-12-29,Bajadas,Andrés Garcia,DF,Getafe,7989856,-121507,-1.5
+2026-12-29,Bajadas,Remiro,PT,Real Sociedad,10760233,-125088,-1.1
+2026-12-29,Bajadas,Dmitrovic,PT,Espanyol,5534570,-127015,-2.2
+2026-12-29,Bajadas,A. Herrero,PT,Málaga,6636414,-127099,-1.9
+2026-12-29,Bajadas,Germán V.,MC,Elche CF,18265027,-127242,-0.7
+2026-12-29,Bajadas,Cucurella,DF,Real Madrid,49772117,-130406,-0.3
+2026-12-29,Bajadas,Lookman,DL,Atlético,5938267,-130420,-2.1
+2026-12-29,Bajadas,Ryan,PT,Levante,11432388,-136784,-1.2
+2026-12-29,Bajadas,Dimitrievski,PT,Valencia,14778137,-139126,-0.9
+2026-12-29,Bajadas,Pathé I. Ciss,MC,Rayo Vallecano,13263212,-141580,-1.1
+2026-12-29,Bajadas,De Galarreta,MC,Athletic Club,6069934,-143944,-2.3
+2026-12-29,Bajadas,Ilaix Moriba,MC,Celta,19221389,-146426,-0.8
+2026-12-29,Bajadas,Revivo,DF,Elche CF,11853936,-146647,-1.2
+2026-12-29,Bajadas,Yoel Lago,DF,Celta,14873993,-147043,-1.0
+2026-12-29,Bajadas,Zaid Romero,DF,Getafe,10635661,-147897,-1.4
+2026-12-29,Bajadas,Buchanan,MC,Villarreal,6692233,-151196,-2.2
+2026-12-29,Bajadas,Mbappé,DL,Real Madrid,178726837,-154377,-0.1
+2026-12-29,Bajadas,Marcos Alonso,DF,Celta,13192985,-158409,-1.2
+2026-12-29,Bajadas,Canales,MC,Racing,15658713,-164125,-1.0
+2026-12-29,Bajadas,Marc Bernal,MC,Barcelona,8121006,-167547,-2.0
+2026-12-29,Bajadas,Hjulmand,MC,Atlético,6987438,-168443,-2.4
+2026-12-29,Bajadas,Agirrezabala,PT,Racing,13596734,-168506,-1.2
+2026-12-29,Bajadas,Fran García,DF,Real Betis,14430032,-171941,-1.2
+2026-12-29,Bajadas,Cucho,DL,Real Betis,22706717,-173803,-0.8
+2026-12-29,Bajadas,Jon Martin,DF,Real Sociedad,13737400,-175840,-1.3
+2026-12-29,Bajadas,Barrios,MC,Atlético,38805093,-177018,-0.5
+2026-12-29,Bajadas,Mariano,DL,Alavés,8908622,-177669,-2.0
+2026-12-29,Bajadas,Barrenetxea,MC,Real Sociedad,7544882,-180989,-2.3
+2026-12-29,Bajadas,Guedes,DL,Real Sociedad,19042945,-181096,-0.9
+2026-12-29,Bajadas,Ibañez,MC,Alavés,13016507,-186210,-1.4
+2026-12-29,Bajadas,R. Terrats,MC,Getafe,7931266,-186827,-2.3
+2026-12-29,Bajadas,Rubén García,MC,Osasuna,19941264,-188212,-0.9
+2026-12-29,Bajadas,Gabriel Jesus,DL,Barcelona,11566402,-189386,-1.6
+2026-12-29,Bajadas,Renato Veiga,DF,Villarreal,8279926,-190356,-2.2
+2026-12-29,Bajadas,David Soria,PT,Getafe,15106073,-193855,-1.3
+2026-12-29,Bajadas,Satriano,DL,Getafe,12031122,-209279,-1.7
+2026-12-29,Bajadas,Gulácsi,PT,Villarreal,10623182,-209966,-1.9
+2026-12-29,Bajadas,Tenaglia,DF,Alavés,16442671,-211487,-1.3
+2026-12-29,Bajadas,Giménez,DF,Deportivo,17945488,-213586,-1.2
+2026-12-29,Bajadas,F. De Jong,MC,Barcelona,10883901,-221506,-2.0
+2026-12-29,Bajadas,Oblak,PT,Atlético,32456880,-227729,-0.7
+2026-12-29,Bajadas,Paredes,DF,Athletic Club,14822060,-231821,-1.5
+2026-12-29,Bajadas,Sivera,PT,Alavés,17018861,-239332,-1.4
+2026-12-29,Bajadas,Fer Niño,DL,Elche CF,22177349,-241889,-1.1
+2026-12-29,Bajadas,Catena,DF,Osasuna,15995114,-245776,-1.5
+2026-12-29,Bajadas,Ayoze,DL,Villarreal,14096908,-258712,-1.8
+2026-12-29,Bajadas,Bernardo Silva,MC,Real Madrid,22009002,-263490,-1.2
+2026-12-29,Bajadas,Ratiu,DF,Rayo Vallecano,18724543,-266152,-1.4
+2026-12-29,Bajadas,Ionut Radu,PT,Celta,26032246,-290155,-1.1
+2026-12-29,Bajadas,Kang-In Lee,MC,Atlético,53541190,-291612,-0.5
+2026-12-29,Bajadas,J. David,DL,Atlético,26743597,-297286,-1.1
+2026-12-29,Bajadas,Lejeune,DF,Rayo Vallecano,13183127,-297468,-2.2
+2026-12-29,Bajadas,Á. Valles,PT,Real Betis,35489379,-309992,-0.9
+2026-12-29,Bajadas,Yeremay,DL,Deportivo,17024580,-339977,-2.0
+2026-12-29,Bajadas,Marc Roca,MC,Real Betis,36005613,-366651,-1.0
+2026-12-29,Bajadas,C. Soler,MC,Real Sociedad,38031849,-367242,-1.0
+2026-12-29,Bajadas,Oyarzabal,DL,Real Sociedad,55151560,-375488,-0.7
+2026-12-29,Bajadas,Koski,DF,Alavés,27316076,-377069,-1.4
+2026-12-29,Bajadas,Mario Soriano,MC,Deportivo,34360712,-377606,-1.1
+2026-12-29,Bajadas,Iñigo Vicente,DL,Racing,18175449,-378040,-2.0
+2026-12-29,Bajadas,Diomande,DL,Real Madrid,111934885,-380205,-0.3
+2026-12-29,Bajadas,Natan,DF,Real Betis,38534369,-405263,-1.0
+2026-12-29,Bajadas,Cabrera,DF,Espanyol,23991245,-456217,-1.9
+2026-12-29,Bajadas,Marc Pubill,DF,Atlético,30148575,-488072,-1.6
+2026-12-29,Bajadas,Camello,DL,Rayo Vallecano,31518234,-537005,-1.7
+2026-12-29,Bajadas,Giuliano,DL,Atlético,54088628,-544647,-1.0
+2026-12-29,Bajadas,Fornals,MC,Real Betis,37598692,-564230,-1.5
+2026-12-29,Bajadas,Iñaki Williams,DL,Athletic Club,25967719,-581544,-2.2
+2026-12-29,Bajadas,Bartra,DF,Real Betis,42969029,-581674,-1.3
+2026-12-29,Bajadas,Sucic,MC,Real Sociedad,49381426,-624693,-1.2
+2026-12-29,Bajadas,Antony,DL,Real Betis,30145903,-645286,-2.1
+2026-12-29,Bajadas,Ez Abde,DL,Real Betis,66524496,-666523,-1.0
+2026-12-29,Bajadas,Joan García,PT,Barcelona,50006051,-673857,-1.3
+2026-12-29,Bajadas,Agoumé,MC,Sevilla,32908538,-705548,-2.1
+2026-12-29,Bajadas,Budimir,DL,Osasuna,56016142,-716315,-1.3
+2026-12-29,Bajadas,Laporte,DF,Athletic Club,36798392,-741935,-2.0
+2026-12-29,Bajadas,Isco,MC,Real Betis,103317542,-816892,-0.8
+2026-12-29,Bajadas,Huijsen,DF,Real Madrid,61251795,-823701,-1.3
+2026-12-29,Bajadas,Edu Expósito,MC,Espanyol,35561491,-847125,-2.3
+2026-12-29,Bajadas,Gerard Martín,DF,Barcelona,40264722,-881781,-2.1
+2026-12-29,Bajadas,Moleiro,MC,Villarreal,76609842,-999167,-1.3
+2026-12-29,Bajadas,Aubameyang,DL,Deportivo,68211858,-1018710,-1.5
+2026-12-29,Bajadas,Julián Alvarez,DL,Atlético,69499588,-1041608,-1.5
+2026-12-29,Bajadas,Álex Baena,MC,Atlético,75868864,-1059313,-1.4
+2026-12-29,Bajadas,Y. Zabiri,DL,Racing,94968886,-1324345,-1.4
+2026-12-29,Bajadas,Pepelu,MC,Valencia,66842969,-1352741,-2.0
+2026-12-29,Bajadas,Vini Jr.,DL,Real Madrid,85717199,-1427394,-1.6
